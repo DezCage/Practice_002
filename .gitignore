@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# System files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+Icon?
+__MACOSX/
+
+# Logs and temp
+*.log
+*.tmp
+
+# Node stuff (just in case)
+node_modules/
+dist/.vscode/
+.DS_Store
